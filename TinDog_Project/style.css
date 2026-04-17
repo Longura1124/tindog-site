@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #f4816c 0%, #f05a7a 100%);
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+}
+
+.text h1 {
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.phone-image img {
+  height: 100vh;
+  object-fit: contain;
+  display: block;
+}
+
+/* FEATURES */
+.feature-icon {
+  background: #f5f5f5;
+  border-radius: 12px;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  color: #555;
+}
+
+/* TESTIMONIAL */
+.dog-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logos img {
+  height: 30px;
+  object-fit: contain;
+  opacity: 0.6;
+}
